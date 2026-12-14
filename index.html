@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nature Photo Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="addTabIndex()">
+
+    <h1>Nature Photo Gallery</h1>
+
+    <div id="image" aria-live="polite">
+        Hover over an image below to display here.
+    </div>
+
+    <div class="gallery">
+
+        <img class="preview" src="images/image1.jpg"
+             alt="Mountain peak surrounded by clouds at sunrise"
+             onmouseover="upDate(this)"
+             onmouseleave="unDo()"
+             onfocus="upDate(this)"
+             onblur="unDo()">
+
+        <img class="preview" src="images/image2.jpg"
+             alt="Green forest with sunlight passing through the trees"
+             onmouseover="upDate(this)"
+             onmouseleave="unDo()"
+             onfocus="upDate(this)"
+             onblur="unDo()">
+
+        <img class="preview" src="images/image3.jpg"
+             alt="Ocean waves crashing onto a sandy beach"
+             onmouseover="upDate(this)"
+             onmouseleave="unDo()"
+             onfocus="upDate(this)"
+             onblur="unDo()">
+
+        <img class="preview" src="images/image4.jpg"
+             alt="Sand dunes in the Moroccan desert"
+             onmouseover="upDate(this)"
+             onmouseleave="unDo()"
+             onfocus="upDate(this)"
+             onblur="unDo()">
+
+        <img class="preview" src="images/image5.jpg"
+             alt="Mountain reflected in a calm lake"
+             onmouseover="upDate(this)"
+             onmouseleave="unDo()"
+             onfocus="upDate(this)"
+             onblur="unDo()">
+
+        <img class="preview" src="images/image6.jpg"
+             alt="Waterfall flowing over rocks surrounded by greenery"
+             onmouseover="upDate(this)"
+             onmouseleave="unDo()"
+             onfocus="upDate(this)"
+             onblur="unDo()">
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
