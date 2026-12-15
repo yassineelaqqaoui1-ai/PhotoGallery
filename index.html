@@ -4,65 +4,68 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nature Photo Gallery</title>
+    <title>Accessible Photo Gallery</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
 </head>
 
 <body onload="addTabIndex()">
 
-    <h1>Nature Photo Gallery</h1>
+    <main>
+        <h1>Nature Photo Gallery</h1>
 
-    <div id="image" aria-live="polite">
-        Hover over an image below to display here.
-    </div>
+        <div id="image" aria-live="polite">
+            Hover over an image below to display here.
+        </div>
 
-    <div class="gallery">
-
-        <img class="preview" src="images/image1.jpg"
-             alt="Mountain peak surrounded by clouds at sunrise"
+        <img class="preview"
+             src="https://images.pexels.com/photos/8255287/pexels-photo-8255287.jpeg?w=1000"
+             alt="Snow-covered mountain under a blue sky"
              onmouseover="upDate(this)"
              onmouseleave="unDo()"
              onfocus="upDate(this)"
              onblur="unDo()">
 
-        <img class="preview" src="images/image2.jpg"
-             alt="Green forest with sunlight passing through the trees"
+        <img class="preview"
+             src="https://images.pexels.com/photos/9821817/pexels-photo-9821817.jpeg?w=1000"
+             alt="Sunlight passing through tall forest trees"
              onmouseover="upDate(this)"
              onmouseleave="unDo()"
              onfocus="upDate(this)"
              onblur="unDo()">
 
-        <img class="preview" src="images/image3.jpg"
-             alt="Ocean waves crashing onto a sandy beach"
+        <img class="preview"
+             src="https://images.pexels.com/photos/7017479/pexels-photo-7017479.jpeg?w=1000"
+             alt="Turquoise ocean waves with white foam"
              onmouseover="upDate(this)"
              onmouseleave="unDo()"
              onfocus="upDate(this)"
              onblur="unDo()">
 
-        <img class="preview" src="images/image4.jpg"
+        <img class="preview"
+             src="https://images.pexels.com/photos/4094260/pexels-photo-4094260.jpeg?w=1000"
              alt="Sand dunes in the Moroccan desert"
              onmouseover="upDate(this)"
              onmouseleave="unDo()"
              onfocus="upDate(this)"
              onblur="unDo()">
 
-        <img class="preview" src="images/image5.jpg"
-             alt="Mountain reflected in a calm lake"
+        <img class="preview"
+             src="https://images.pexels.com/photos/1097491/pexels-photo-1097491.jpeg?w=1000"
+             alt="Mountains and trees reflected in a calm lake"
              onmouseover="upDate(this)"
              onmouseleave="unDo()"
              onfocus="upDate(this)"
              onblur="unDo()">
 
-        <img class="preview" src="images/image6.jpg"
-             alt="Waterfall flowing over rocks surrounded by greenery"
+        <img class="preview"
+             src="https://images.pexels.com/photos/8861701/pexels-photo-8861701.jpeg?w=1000"
+             alt="Waterfall flowing from a cliff into the ocean"
              onmouseover="upDate(this)"
              onmouseleave="unDo()"
              onfocus="upDate(this)"
              onblur="unDo()">
-
-    </div>
-
-    <script src="script.js"></script>
+    </main>
 
 </body>
 </html>
